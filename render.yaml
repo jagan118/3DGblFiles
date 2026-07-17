@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: 3dobjectsPractice
+    env: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist/3DGBLFILES/browser
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
