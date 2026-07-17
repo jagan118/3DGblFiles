@@ -1,0 +1,13 @@
+.simulation-dashboard {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.panel {
+  flex: 1; /* Gives exactly 50% width to each component */
+  height: 100%;
+  border: 2px solid #ccc; /* Optional separation line */
+  box-sizing: border-box;
+}

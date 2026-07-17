@@ -1,0 +1,8 @@
+/* Apply this inside both component CSS files */
+div[id="rendererContainer"], 
+.canvas-container,
+div {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
